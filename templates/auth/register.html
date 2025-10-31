@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Registrarse{% endblock %}
+{% block content %}
+  <h2>Registro</h2>
+  <form method="POST">
+    {{ form.hidden_tag() }}
+    <label>
+      Email
+      {{ form.email(class_='') }}
+      {% for error in form.email.errors %}
+        <small style="color:red">{{ error }}</small>
+      {% endfor %}
+    </label>
+    <label>
+      Contraseña
+      {{ form.password(class_='') }}
+      {% for error in form.password.errors %}
+        <small style="color:red">{{ error }}</small>
+      {% endfor %}
+    </label>
+    <label>
+      Confirmar Contraseña
+      {{ form.confirm(class_='') }}
+      {% for error in form.confirm.errors %}
+        <small style="color:red">{{ error }}</small>
+      {% endfor %}
+    </label>
+    {{ form.submit(class_='') }}
+  </form>
+  <p>¿Ya tienes cuenta? <a href="{{ url_for('auth.login') }}">Inicia sesión</a>.</p>
+{% endblock %}

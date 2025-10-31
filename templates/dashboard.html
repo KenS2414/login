@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+  <article>
+    <header><h1>Dashboard</h1></header>
+    <p>Hola, {{ user.email }}. Esta ruta está protegida.</p>
+    <p><a href="{{ url_for('auth.logout') }}">Cerrar sesión</a></p>
+  </article>
+{% endblock %}

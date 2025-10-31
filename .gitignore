@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Environment & secrets
+.env
+
+# Local DB files
+app.db
+*.sqlite3
+*.db
+
+# Alembic cache
+migrations/versions/__pycache__/

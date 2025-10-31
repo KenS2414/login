@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Restablecer contraseña{% endblock %}
+{% block content %}
+  <h2>Restablecer contraseña</h2>
+  <form method="POST">
+    {{ form.hidden_tag() }}
+    <label>Nueva contraseña
+      {{ form.password() }}
+      {% for error in form.password.errors %}
+        <small style="color:red">{{ error }}</small>
+      {% endfor %}
+    </label>
+    <label>Confirmar
+      {{ form.confirm() }}
+      {% for error in form.confirm.errors %}
+        <small style="color:red">{{ error }}</small>
+      {% endfor %}
+    </label>
+    {{ form.submit() }}
+  </form>
+{% endblock %}

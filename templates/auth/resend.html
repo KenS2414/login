@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block title %}Reenviar confirmación{% endblock %}
+{% block content %}
+  <h2>Reenviar confirmación</h2>
+  <form method="POST">
+    <label>Email
+      <input type="email" name="email" required>
+    </label>
+    <button type="submit">Enviar enlace</button>
+  </form>
+{% endblock %}

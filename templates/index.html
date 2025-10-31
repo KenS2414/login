@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+  <article>
+    <header>
+      <h1>Bienvenido</h1>
+    </header>
+    <ul>
+      <li><a href="{{ url_for('auth.login') }}">Login</a></li>
+      <li><a href="{{ url_for('auth.register') }}">Registro</a></li>
+      <li><a href="{{ url_for('dashboard') }}">Dashboard (protegido)</a></li>
+  <li><a href="{{ url_for('auth.forgot_password') }}">Olvidé mi contraseña</a></li>
+  <li><a href="{{ url_for('auth.resend_confirmation') }}">Reenviar confirmación</a></li>
+    </ul>
+  </article>
+{% endblock %}
